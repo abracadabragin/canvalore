@@ -1,23 +1,5 @@
-# Rslib project
+# Canvalore (short for Canvas Lore)
 
-## Setup
+trying to create a tool for content management systems here, something between Confluence and Miro
 
-Install the dependencies:
-
-```bash
-pnpm install
-```
-
-## Get started
-
-Build the library:
-
-```bash
-pnpm build
-```
-
-Build the library in watch mode:
-
-```bash
-pnpm dev
-```
+good luck to me
